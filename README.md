@@ -1,6 +1,8 @@
 <!-- Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Gibran%20Saputra&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=IT%20Student%20%7C%20Web%20%26%20Mobile%20Dev%20%7C%20UI%2FUX%20%26%20AI%20Enthusiast&descAlignY=62&descSize=16&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Gibran%20Saputra&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=IT%20Student%20%E2%80%A2%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20AI&descAlignY=62&descSize=16&animation=fadeIn" alt="Header Banner" />
+
+  <br />
 
   <a href="https://github.com/GibranSaputra11">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Information+Technology+%40+UMY;Full-Stack+Web+%26+Mobile+Developer;UI%2FUX+Designer+%E2%80%94+Minimalist+%26+Design+Thinking;Building+AI-Powered+Web+Applications" alt="Typing SVG" />
@@ -32,10 +34,10 @@ Information Technology undergraduate at **Universitas Muhammadiyah Yogyakarta (U
 
 <div align="left">
   <a href="https://discord.com/users/1113459428725903463" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-Profile-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2&labelColor=161B22" alt="Discord" />
+    <img src="https://img.shields.io/badge/Discord-Profile-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161B22" alt="Discord" />
   </a>
   <a href="https://t.me/qbygy11" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-@qbygy11-0D1117?style=for-the-badge&logo=telegram&logoColor=26A5E4&labelColor=161B22" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-@qbygy11-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161B22" alt="Telegram" />
   </a>
 </div>
 
@@ -46,11 +48,7 @@ Information Technology undergraduate at **Universitas Muhammadiyah Yogyakarta (U
 ### Tech Stack & Tools
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,py,cpp,html,css,nodejs,express,tailwind,postgres,figma,git,github,vscode&theme=dark&perline=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,py,cpp,html,css,nodejs,express,tailwind,postgres,figma,git,github,vscode&theme=light&perline=7" />
-    <img src="https://skillicons.dev/icons?i=js,py,cpp,html,css,nodejs,express,tailwind,postgres,figma,git,github,vscode&theme=dark&perline=7" alt="Tech Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=js,py,cpp,html,css,nodejs,express,tailwind,postgres,figma,git,github,vscode&theme=dark&perline=7" alt="Tech Stack" />
 </div>
 
 <br />
