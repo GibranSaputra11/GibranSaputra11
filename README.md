@@ -5,7 +5,7 @@
   <br />
 
   <a href="https://github.com/GibranSaputra11">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Information+Technology+%40+UMY;Full-Stack+Web+%26+Mobile+Developer;UI%2FUX+Designer+%E2%80%94+Minimalist+%26+Design+Thinking;Building+AI-Powered+Web+Applications" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Information+Technology+%40+UMY;Full-Stack+Web+%26+Android+(Kotlin)+Developer;UI%2FUX+Designer+%E2%80%94+Minimalist+%26+Design+Thinking;Building+REST+APIs+%26+AI-Powered+Applications" alt="Typing SVG" />
   </a>
 
   <br />
@@ -22,10 +22,10 @@
 
 ### About Me
 
-Information Technology undergraduate at **Universitas Muhammadiyah Yogyakarta (UMY)** focused on crafting clean, functional digital products. I enjoy bridging **minimalist UI/UX design**, **modern web/mobile engineering**, and **practical AI integration**.
+Information Technology undergraduate at **Universitas Muhammadiyah Yogyakarta (UMY)** focused on building clean, functional digital products across **Android (Kotlin / Jetpack Compose)**, **Full-Stack Web (Node.js, Express, React)**, and **Desktop (.NET / C#)**.
 
-- **Currently Building:** AI-integrated web apps & RESTful web services
-- **Core Interests:** Web & Mobile Development, UI/UX (*Design Thinking* & *Minimalist Design*), and Generative AI
+- **Currently Building:** End-to-end mobile & web systems (LaporWarga ecosystem & AI-powered apps)
+- **Core Interests:** Mobile & Web Engineering, RESTful APIs, UI/UX (*Design Thinking* & *Minimalist Design*), and Generative AI
 - **Mindset:** Clean architecture, purposeful design, and continuous iteration
 
 <br />
@@ -48,22 +48,39 @@ Information Technology undergraduate at **Universitas Muhammadiyah Yogyakarta (U
 ### Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,py,cpp,html,css,nodejs,express,tailwind,postgres,figma,git,github,vscode&theme=dark&perline=7" alt="Tech Stack" />
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=kotlin,js,cpp,cs,py,php,html,css&theme=dark" alt="Languages" />
+
+<br /><br />
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,vite,tailwind,flask,dotnet,sequelize&theme=dark" alt="Frameworks and Libraries" />
+
+<br /><br />
+
+**Databases, Cloud & Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,sqlite,vercel,androidstudio,vscode,visualstudio,figma,git&theme=dark" alt="Databases Cloud and Tools" />
+
 </div>
 
 <br />
 
 ---
 
-### Featured Projects & Explorations
+### Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **LaporWarga** | Community reporting platform for submitting and tracking public issues & citizen reports | `Web / Mobile` `REST API` `UI/UX` |
-| **AgriStock** | Agricultural stock & inventory management system for monitoring supply and product flow | `Web App` `Database` `Inventory System` |
-| **Financial AI Track** | Full-stack financial tracking web app enhanced with Generative AI insights | `Express.js` `PostgreSQL` `Sequelize` `Tailwind` `Gemini AI` |
-| **AI Chat Bot Service** | Modular web service with a Universal AI architecture & tokenized minimalist UI | `Node.js` `Express.js` `Tailwind CSS` `REST API` |
-| **Retail Inventory UI/UX** | End-to-end interface research & minimalist redesign using Design Thinking | `Figma` `Design System` `Prototyping` |
+| [**LaporWarga**](https://github.com/GibranSaputra11/0163_LaporWarga) & [**API**](https://github.com/GibranSaputra11/0163_LaporWarga_PWS) | Citizen reporting ecosystem for neighborhood environmental issues (Android app + REST API backend) | `Kotlin` `Jetpack Compose` `MVVM` `Express.js` `PostgreSQL` `Supabase` `JWT` |
+| [**AgriStok**](https://github.com/GibranSaputra11/D10_AgriStok) | Desktop agricultural stock & supplier inventory management app with full CRUD & SQL security study | `C#` `.NET` `SQL Server` |
+| [**Financial AI Track**](https://github.com/GibranSaputra11/Financial-AI-Track) | Full-stack personal finance web app enhanced with Generative AI insights | `Express.js` `EJS` `PostgreSQL` `Sequelize` `Tailwind` `Gemini AI` |
+| [**Smart Gallery**](https://github.com/GibranSaputra11/PAW-Project-SmartGallery) | Full-stack web gallery application built with structured MVC architecture & automated tests | `Node.js` `Express.js` `EJS` `Vitest` |
+| [**Retail Inventory UI**](https://github.com/GibranSaputra11/retail-inventory-ui) | Minimalist retail inventory dashboard prototype built with Design Thinking & interactive charts | `React` `Vite` `Tailwind CSS` `Recharts` `Figma` |
+| [**AI Chat Bot Service**](https://github.com/GibranSaputra11/163_ChatBot) | Modular AI chatbot web service featuring a clean tokenized minimalist interface | `Node.js` `Express.js` `JavaScript` `REST API` |
 
 <br />
 
